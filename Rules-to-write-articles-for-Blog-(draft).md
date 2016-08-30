@@ -29,4 +29,6 @@ category: category
 
 * All resources and assets used in the article have to be free to share.
 
-* Articles in MD have to be placed in folder `_posts`
+* For publication purposes, articles in MD have to be placed in folder `_posts`
+
+* For testing purposes, articles in MD have to be placed in folder `_drafts`. When you finish your draft, move it to the `_posts` folder
