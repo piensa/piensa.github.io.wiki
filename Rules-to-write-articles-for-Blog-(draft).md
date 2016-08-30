@@ -1,6 +1,6 @@
 Have fun writing articles for the blog of Piensa, and take into account all authors should follow some rules before delivering the file to the editor.
 
-* Articles have to be written using Markdown. 
+* Articles have to be written using Markdown (MD). 
 > How to write a [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 * Every markdown file have to fill following fields in header:
