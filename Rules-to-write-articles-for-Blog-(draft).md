@@ -5,17 +5,16 @@ Have fun writing articles for the blog of Piensa, and take into account all auth
 
 * Every markdown file have to fill following fields in header:
 
-`layout: post`
-
-`title: "Article Title"`
-
-`author: name`
-
-`author-url: name-lastname`
-
-`image: image.extension`
-
-`category: category`
+```
+---
+layout: post
+title: "Article Title"
+author: name
+author-url: name-lastname
+image: image.extension
+category: category
+---
+```
 > If the category doesn’t exist, you can create it [insert link]
 
 `category-url: category`
